@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en-us">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NO</title>
+    <link rel="stylesheet" href="css/global.css" type="text/css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <br><br><br><br><br>
+
+        <header>
+
+            <p>Steve says...</p>
+            <h1>NO</h1>
+            <p class="subhead">NOW GET BACK TO WORK!</p>
+            <p class="subhead">WHY ARE YOU ON YOUR PHONE? THATS A WRITE UP!</p>
+        
+        </header>
+
+        <audio id="no-audio" autoplay>
+
+            <source src="no.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+
+        </audio>
+
+        <script>
+            // Some browsers block autoplay with sound until there's interaction
+            const audio = document.getElementById("no-audio");
+
+            // Try to play it on load (may fail without user interaction)
+            audio.play().catch(() => {
+                // Optional: Prompt user if autoplay is blocked
+                const btn = document.createElement("button");
+                btn.textContent = "Click to ask another stupid question";
+                btn.onclick = () => audio.play();
+                document.body.appendChild(btn);
+            });6
+
+        </script>
+
+    </div>
+
+
+
+    <footer>
+        <p>&copy; 2025 Zane Wanke - Copy this code if you want i really dont care</p>
+    </footer>
+
+</body>
